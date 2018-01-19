@@ -1,8 +1,13 @@
+1/19/2018 
+TODO:
+1. check simulation with 2 links
+
+
 1/18/2018 
 TODO:
 1. check debug retransmissions and debt updates with pn > 0
 2. clear expired packets
-3. check simulation with 2 links
+3. check remaining interval time before each transmission 
 
 1/17/2018 
 Progress:
