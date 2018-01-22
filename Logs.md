@@ -1,7 +1,11 @@
-1/19/2018 
+1/22/2018
 TODO:
 1. check simulation with 2 links
+2. Test symmetric case (based on MATLAB settings)
 
+1/21/2018
+Progress:
+1. check remaining interval time before each transmission 
 
 1/18/2018 
 TODO:
