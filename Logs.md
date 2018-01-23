@@ -1,9 +1,12 @@
-
-
+1/23/2018
+TODO:
+1. Test symmetric case (based on MATLAB settings)
+2. Implement FCSMA
 
 1/22/2018
 TODO:
-1. check simulation with 3 links
+1. implement decentralized priority algorithm
+2. check simulation with 3 links
 
 1/21/2018
 Progress:
