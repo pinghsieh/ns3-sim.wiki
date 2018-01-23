@@ -1,7 +1,9 @@
+
+
+
 1/22/2018
 TODO:
-1. check simulation with 2 links
-2. Test symmetric case (based on MATLAB settings)
+1. check simulation with 3 links
 
 1/21/2018
 Progress:
