@@ -6,6 +6,8 @@ TODO:
 1/22/2018
 TODO:
 1. implement decentralized priority algorithm
+- add a new module "RTLinkParams"
+- reference: https://www.nsnam.org/docs/manual/html/new-modules.html
 2. check simulation with 3 links
 
 1/21/2018
