@@ -1,6 +1,6 @@
 Q1: Error "undefined vtable for a new class" in building process 
 
-A: Be sure to do the following 
+ANS: Be sure to do the following 
 
 - Implement all virtual functions defined in the base class
 - Make sure the base class destructor is virtual
