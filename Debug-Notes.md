@@ -1,4 +1,4 @@
-Q1: undefined vtable for a new class 
+Q1: Error "undefined vtable for a new class" in building process 
 
 A: Be sure to do the following 
 
