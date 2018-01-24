@@ -1,4 +1,4 @@
-Q1: Error "undefined vtable for a new class" in building process 
+## Q1: Error "undefined vtable for a new class" in building process 
 
 ANS: Be sure to do the following 
 
@@ -9,8 +9,8 @@ ANS: Be sure to do the following
 REF: https://groups.google.com/forum/#!topic/ns-3-users/s83PxMawxGI
 
 
+## Q2: "Error while loading shared libraries" in eclipse
 
-Q2: "Error while loading shared libraries" in eclipse
 ANS: In debug configuration, we need to set the environment variable,
 such as: 
 ```
