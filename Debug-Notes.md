@@ -6,4 +6,12 @@ ANS: Be sure to do the following
 - Make sure the base class destructor is virtual
 - Implement the destructor in your new class
 
-REF: https://groups.google.com/forum/#!topic/ns-3-users/s83PxMawxGI
+[REF]: https://groups.google.com/forum/#!topic/ns-3-users/s83PxMawxGI
+
+Q2: "Error while loading shared libraries" in eclipse
+ANS: In debug configuration, we need to set the environment variable,
+
+such as: ${workspace_loc:/ns3-sim}/ns-allinone-3.26/ns-3.26/build
+
+[REF 1]: https://www.nsnam.org/wiki/HOWTO_configure_Eclipse_with_ns-3
+[RFE 2]: https://groups.google.com/forum/#!topic/ns-3-users/iIQUPoJlYMI
