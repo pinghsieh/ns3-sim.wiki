@@ -10,8 +10,8 @@ ANS: Be sure to do the following
 
 Q2: "Error while loading shared libraries" in eclipse
 ANS: In debug configuration, we need to set the environment variable,
-
-such as: ${workspace_loc:/ns3-sim}/ns-allinone-3.26/ns-3.26/build
+such as: \${workspace_loc:/ns3-sim}/ns-allinone-3.26/ns-3.26/build
 
 [REF 1]: https://www.nsnam.org/wiki/HOWTO_configure_Eclipse_with_ns-3
+
 [RFE 2]: https://groups.google.com/forum/#!topic/ns-3-users/iIQUPoJlYMI
