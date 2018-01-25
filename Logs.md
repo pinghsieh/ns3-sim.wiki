@@ -2,6 +2,7 @@
 TODO:
 1. Fix backoff = 1 event (in UpdateBackoff()) 
 2. Fix RTLinkParams::ChangePriorityIfNeeded, ACT_UP logic
+
 1/23/2018
 TODO:
 1. Test symmetric case (based on MATLAB settings)
