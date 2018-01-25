@@ -20,3 +20,6 @@ REF: https://www.nsnam.org/wiki/HOWTO_configure_Eclipse_with_ns-3
 
 REF: https://groups.google.com/forum/#!topic/ns-3-users/iIQUPoJlYMI
 
+### Q3: Error "expected class-name before ‘{’ token"
+
+REF: https://stackoverflow.com/questions/5319906/error-expected-class-name-before-token
