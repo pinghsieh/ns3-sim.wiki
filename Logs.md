@@ -1,43 +1,43 @@
-1/25/2018
+## 1/25/2018
 
-TODO:
+### TODO:
 1. Debug why priority update not correct (refer to the log file)
 
-Progress:
+### Progress:
 1. Fix backoff = 1 event (in UpdateBackoff()) 
 2. Fix RTLinkParams::ChangePriorityIfNeeded, ACT_UP logic
 3. Output delivery debt to file
 
 
-1/23/2018
+## 1/23/2018
 
-TODO:
+### TODO:
 1. Test symmetric case (based on MATLAB settings)
 2. Implement FCSMA
 
-1/22/2018
+## 1/22/2018
 
-TODO:
+### TODO:
 1. implement decentralized priority algorithm
 - add the new model "RTLinkParams" to a new module "real-time-wireless"
 - reference: https://www.nsnam.org/docs/manual/html/new-modules.html
 2. check simulation with 3 links
 
-1/21/2018
+## 1/21/2018
 
-Progress:
+### Progress:
 1. check remaining interval time before each transmission 
 
-1/18/2018 
+## 1/18/2018 
 
-TODO:
+### TODO:
 1. check debug retransmissions and debt updates with pn > 0
 2. clear expired packets
 3. check remaining interval time before each transmission 
 
-1/17/2018 
+## 1/17/2018 
 
-Progress:
+### Progress:
 1. Verify correctness of deterministic backoff
 2. Verify retransmissions with pn = 0
 3. Implement pseudo unreliable channels
