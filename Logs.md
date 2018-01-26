@@ -1,5 +1,5 @@
 1/25/2018
-TODO:
+Progress:
 1. Fix backoff = 1 event (in UpdateBackoff()) 
 2. Fix RTLinkParams::ChangePriorityIfNeeded, ACT_UP logic
 
