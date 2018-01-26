@@ -1,7 +1,12 @@
 1/25/2018
+TODO:
+1. Debug why priority update not correct (refer to the log file)
+
 Progress:
 1. Fix backoff = 1 event (in UpdateBackoff()) 
 2. Fix RTLinkParams::ChangePriorityIfNeeded, ACT_UP logic
+3. Output delivery debt to file
+
 
 1/23/2018
 TODO:
