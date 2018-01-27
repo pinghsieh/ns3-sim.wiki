@@ -4,7 +4,9 @@
 1. Fix the problem that priority is sometimes not updated correctly
 2. Fix the problem that delivery debt does not go down with pn = 1
 
-The root cause is that effective tx duration should be (TX air time) + (SIFS) + (ACK time) + (DIFS)
+The root cause is that effective tx duration should be:
+ 
+(TX air time) + (SIFS) + (ACK time) + (DIFS)
 
 Don't forget DIFS!!!
 ## 1/25/2018
