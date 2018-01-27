@@ -1,3 +1,12 @@
+## 1/27/2018
+
+### TODO:
+
+1. Configure Wi-Fi default retransmission?
+2. Test with 3 links and pn = 0.5
+3. test with more links
+4. Implement FCSMA
+
 ## 1/26/2018
 
 ### Progress:
