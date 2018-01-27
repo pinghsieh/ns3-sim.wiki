@@ -1,3 +1,9 @@
+## 1/26/2018
+
+### TODO:
+1. Fix the problem that priority is sometimes not updated correctly
+2. Fix the problem that delivery debt does not go down with pn = 1
+
 ## 1/25/2018
 
 ### TODO:
