@@ -1,7 +1,7 @@
 ## Decentralized Priority Algorithm
 
 ## Key Challenges
-1. Need to check interval boundary before a transmission
+1. Need to check interval boundary before any transmission (including new transmission and retransmissions)
 
 2. Update backoff counter at the beginning of each interval (hence, different from conventional CSMA)
 
