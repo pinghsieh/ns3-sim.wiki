@@ -1,3 +1,10 @@
+## 1/28/2018
+
+### TODO:
+1. Implement empty packet if no arrival
+2. Reproduce results of Sigmetric version
+3. FCSMA
+
 ## 1/27/2018
 
 ### TODO:
