@@ -4,9 +4,11 @@
 
 1. Configure Wi-Fi default max retransmission count
 - Set maxSlrc = max of uint32_t
-2. Test with 3 links and pn = 0.5
-3. test with more links
-4. Implement FCSMA
+2. Fix the problem that priority is sometimes not updated correctly
+- Disable retransmissions for debug
+3. Test with 3 links and pn = 0.5
+4. test with more links
+5. Implement FCSMA
 
 ## 1/26/2018
 
