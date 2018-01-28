@@ -2,7 +2,8 @@
 
 ### TODO:
 
-1. Configure Wi-Fi default retransmission?
+1. Configure Wi-Fi default max retransmission count
+- Set maxSlrc = max of uint32_t
 2. Test with 3 links and pn = 0.5
 3. test with more links
 4. Implement FCSMA
