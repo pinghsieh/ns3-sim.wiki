@@ -5,8 +5,9 @@
 1. Configure Wi-Fi default max retransmission count
 - Set maxSlrc = max of uint32_t
 2. Fix the problem that priority is sometimes not updated correctly
-- Solution: also check deadlines before calling StartTransmission()
-- Solution: need to send an empty packet to claim priority
+- Solution part I  : also check deadlines before calling StartTransmission()
+- Solution part II : need to send an empty packet to claim priority
+- Solution part III: do not move up if no transmission
 3. Test with 3 links and pn = 0.5
 4. test with more links
 5. Implement FCSMA
