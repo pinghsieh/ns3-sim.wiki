@@ -1,9 +1,14 @@
 ## 1/28/2018
 
-### TODO:
+### Progress:
 1. Implement empty packet if no arrival
+2. Implement Bernoulli, uniform arrival processes
+3. Test 5-link symmetric case
+
+### TODO:
+1. FCSMA
 2. Reproduce results of Sigmetric version
-3. FCSMA
+
 
 ## 1/27/2018
 
