@@ -7,6 +7,8 @@
 
 ### TODO:
 1. FCSMA
+- choose a new backoff number whenever RX ends or TX ends, regardless of TX success or failure
+- different deficit definition
 2. Reproduce results of Sigmetric version
 
 
