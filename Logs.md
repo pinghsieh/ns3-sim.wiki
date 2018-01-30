@@ -1,3 +1,18 @@
+## 1/30/2018
+
+### TODO:
+1. Test with 10 links and 20 links for DB-DP and FCSMA
+2. Implement LDF
+3. Test with 10 links and 20 links for DB-DP and FCSMA
+4. Reproduce results of Sigmetrics version
+
+## 1/29/2018
+
+### Progress:
+1. FCSMA
+- choose a new backoff number whenever RX ends or TX ends, regardless of TX success or failure
+- different deficit definition
+
 ## 1/28/2018
 
 ### Progress:
