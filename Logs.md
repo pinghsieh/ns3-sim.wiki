@@ -2,9 +2,10 @@
 
 ### TODO:
 1. Test with 10 links and 20 links for DB-DP and FCSMA
-2. Implement LDF
-3. Test with 10 links and 20 links for DB-DP and FCSMA
-4. Reproduce results of Sigmetrics version
+2. Empty packet with no ACK 
+3. Implement LDF
+4. Test with 10 links and 20 links for DB-DP and FCSMA
+5. Reproduce results of Sigmetrics version
 
 ## 1/29/2018
 
