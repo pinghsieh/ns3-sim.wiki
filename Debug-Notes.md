@@ -24,4 +24,6 @@ REF: https://groups.google.com/forum/#!topic/ns-3-users/iIQUPoJlYMI
 
 REF: https://stackoverflow.com/questions/5319906/error-expected-class-name-before-token
 
-### Q4: Random numbers freezed at some value
+### Q4: Program terminates abruptly (exit 1)
+
+ANS: Remember to initialize every class member, especially pointers
