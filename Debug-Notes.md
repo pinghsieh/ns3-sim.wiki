@@ -27,3 +27,7 @@ REF: https://stackoverflow.com/questions/5319906/error-expected-class-name-befor
 ### Q4: Program terminates abruptly (exit 1)
 
 ANS: Remember to initialize every class member, especially pointers
+
+### Q5: Assert fails at Buffer::Iterator::Next - "NS_ASSERT(m_current + delta <= m_dataEnd)" (Line 858 in Buffer.h)
+
+ANS: Cannot have packets with 0 byte payload
