@@ -23,3 +23,5 @@ REF: https://groups.google.com/forum/#!topic/ns-3-users/iIQUPoJlYMI
 ### Q3: Error "expected class-name before ‘{’ token"
 
 REF: https://stackoverflow.com/questions/5319906/error-expected-class-name-before-token
+
+### Q4: Random numbers freezed at some value
