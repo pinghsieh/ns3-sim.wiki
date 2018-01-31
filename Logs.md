@@ -6,8 +6,9 @@
 - DB-DP, 10links-> Somehow priority 9/10 does not function correctly
 
 2. Empty packet with no ACK 
-3. Implement LDF
-4. Reproduce results of Sigmetrics version
+3. Change how delivery debt is updated (increase qn every interval)
+4. Implement LDF
+5. Reproduce results of Sigmetrics version
 
 ## 1/29/2018
 
