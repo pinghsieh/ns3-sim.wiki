@@ -2,10 +2,12 @@
 
 ### TODO:
 1. Test with 10 links and 20 links for DB-DP and FCSMA
+- FCSMA, 10links-> Done!
+- DB-DP, 10links-> Somehow priority 9/10 does not function correctly
+
 2. Empty packet with no ACK 
 3. Implement LDF
-4. Test with 10 links and 20 links for DB-DP and FCSMA
-5. Reproduce results of Sigmetrics version
+4. Reproduce results of Sigmetrics version
 
 ## 1/29/2018
 
