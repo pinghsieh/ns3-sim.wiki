@@ -10,3 +10,5 @@
 4. Handle retransmissions upon receiving physical ACKs
 
 5. Need to update priorities based on interference 
+
+6. Revise the default backoff decrement (rounding issue, e.g. 8.999us)
