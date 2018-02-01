@@ -2,12 +2,12 @@
 
 ### Progess:
 1. Fix the "missing backoff slot" problem (e.g. originally 8.999us did NOT count as a slot)
-
+2. Change how delivery debt is updated (increase qn every interval)
+3. ACK of a dummy packet should not trigger any decrease in delivery debt 
 ### TODO:
-1. Change how delivery debt is updated (increase qn every interval)
-2. Implement LDF
-3. Empty packet with no ACK 
-4. Reproduce results of Sigmetrics version
+
+1. Implement LDF
+2. Reproduce results of Sigmetrics version
 ## 1/30/2018
 
 ### TODO:
