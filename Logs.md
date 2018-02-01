@@ -7,6 +7,11 @@
 ### TODO:
 
 1. Implement LDF
+- Create a class for centralized scheduler (called RT-scheduler)
+- This class should have RT-link-params of all the links
+- A scheduling decision = Scheduler controls to which it injects a new packet 
+- Upon getting ACK, DcaTxop calls the scheduler to inject a new packet if any
+- Delivery debt is updated only at the interval boundary
 2. Reproduce results of Sigmetrics version
 ## 1/30/2018
 
