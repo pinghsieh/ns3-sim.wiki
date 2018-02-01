@@ -31,3 +31,8 @@ ANS: Remember to initialize every class member, especially pointers
 ### Q5: Assert fails at Buffer::Iterator::Next - "NS_ASSERT(m_current + delta <= m_dataEnd)" (Line 858 in Buffer.h)
 
 ANS: Cannot have packets with 0 byte payload
+
+### Q6: Why backoff numbers not decremented correctly?
+
+ANS: In Dcf-manager.cc, the decrement is calculated using "round to lower", instead of "round to nearest integer".
+For example, 8.999us is not viewed as 1 slot in the original code.
