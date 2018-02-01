@@ -1,14 +1,19 @@
+## 1/31/2018
+
+### Progess:
+1. Fix the "missing backoff slot" problem (e.g. originally 8.999us did NOT count as a slot)
+
+### TODO:
+1. Change how delivery debt is updated (increase qn every interval)
+2. Implement LDF
+3. Empty packet with no ACK 
+4. Reproduce results of Sigmetrics version
 ## 1/30/2018
 
 ### TODO:
 1. Test with 10 links and 20 links for DB-DP and FCSMA
 - FCSMA, 10links-> Done!
 - DB-DP, 10links-> Somehow priority 9/10 does not function correctly
-
-2. Empty packet with no ACK 
-3. Change how delivery debt is updated (increase qn every interval)
-4. Implement LDF
-5. Reproduce results of Sigmetrics version
 
 ## 1/29/2018
 
