@@ -36,3 +36,7 @@ ANS: Cannot have packets with 0 byte payload
 
 ANS: In Dcf-manager.cc, the decrement is calculated using "round to lower", instead of "round to nearest integer".
 For example, 8.999us is not viewed as 1 slot in the original code.
+
+## Q7: Why exit value -1 (SIGSEGV)?
+
+ANS: It turns out that the in "RT-Scheduler::STartSchedulingTransmissionsNow()", we need to do DecrementPacketCount(1) first and then EnqueueOnePacket() later. Otherwise, the scheduling process will become an infinite loop.
