@@ -1,6 +1,21 @@
+## 2/3/2018
+
+### Progress:
+1. Finish LDF
+- Create a class for centralized scheduler (called RT-scheduler)
+- This class should have RT-link-params of all the links
+- A scheduling decision = Scheduler controls to which it injects a new packet 
+- Upon getting ACK or packet expiry, DcaTxop calls the scheduler to inject a new packet if any
+- Delivery debt is updated only at the interval boundary
+2. Fix the SIGSEGV problem due to infinite scheduling loop
+
+### TODO:
+1. Reproduce results of Sigmetrics version
+2. Write a parser file for plotting in MATLAB
+
 ## 2/1/2018
 
-### TODO
+### TODO:
 
 1. Implement LDF
 - Create a class for centralized scheduler (called RT-scheduler)
@@ -12,7 +27,7 @@
 
 ## 1/31/2018
 
-### Progess:
+### Progress:
 1. Fix the "missing backoff slot" problem (e.g. originally 8.999us did NOT count as a slot)
 2. Change how delivery debt is updated (increase qn every interval)
 3. ACK of a dummy packet should not trigger any decrease in delivery debt 
