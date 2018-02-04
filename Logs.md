@@ -12,6 +12,7 @@
 ### TODO:
 1. Reproduce results of Sigmetrics version
 - Use the same debt function as Sigmetrics paper
+- write a batch file and use input arguments to switch between test cases
 2. Write a parser file for plotting in MATLAB
 
 ## 2/1/2018
