@@ -1,3 +1,8 @@
+## 2/5/2018
+
+### TODO:
+1. Collect all results
+2. Create a member for counting timely-throughput
 ## 2/3/2018
 
 ### Progress:
